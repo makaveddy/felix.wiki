@@ -37,15 +37,21 @@ Back end built on MongoDB to save user auth and user data.
 
 ## Group Members & Work Breakdown
 
-**Eddy Flores**,
-**Vivienne Van Vliet**,
-**Aimy Yu**,
-**Karl Fleener**
+**Eddy Flores (Team Lead)**,
+**Vivienne Van Vliet (Flex)**,
+**Aimy Yu (Backend Lead)**,
+**Karl Fleener (Frontend Lead)**
 
 ### Day 1 (MVP: User Auth)
 
-  - Backend - **Aimy/Viv**
-  - Frontend - **Karl/Eddy**
+   Backend - **Aimy/Viv**
+   - setting up skeleton
+   - setting up auth database
+
+   Frontend - **Karl/Eddy**
+   - setting up login/signup forms (css styling)
+   - conceptual design the main dash, emotion show page, and profile page (contains index of favorites)
+   - head start on readME
 
 ### Day 2 (MVP: User Auth)
   - Connect User Auth to frontend 
