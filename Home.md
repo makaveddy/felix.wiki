@@ -1,5 +1,5 @@
 # Felix
-app-felix.herokuapp.com
+[Live site](http://app-felix.herokuapp.com/#/login)
 ### Felix 
 
 Felix is a web app that provides a user a curated list of media to enjoy based on the emotion that they select. 
