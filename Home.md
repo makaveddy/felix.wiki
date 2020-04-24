@@ -2,11 +2,11 @@
 [Live site](http://app-felix.herokuapp.com/#/login)
 ### Felix 
 
-Felix is a web app that provides a user a curated list of media to enjoy based on the emotion that they select. 
+Felix is a web app that provides a user a curated list of media to enjoy based on the emotion that they would like to experience. 
 
 ## Background and Overview
 
-For the times when you want to boost your current emotion or want to change to a different emotion then Felix is here to help. Just choose the emotion that you want to feel and Felix will give you a selection of handpicked media that will help you feel that chosen emotion!
+For the times when you want to boost your mood or want to experience the blues then Felix is here to help. Just choose the emotion that you want to feel and Felix will give you a selection of handpicked media to get you there!
 
 We will need to: 
   * Build a database to store curated lists of media
@@ -18,7 +18,7 @@ We will need to:
    - [ ] User authorization: sign up and log in
    - [ ] Dashboard/Splash page
    - [ ] Categories/emotions
-   - [ ] Content List (media type: video)
+   - [ ] Content list (media type: video)
    - [ ] Profile page
    - [ ] Favorites
    - [ ] Production README
@@ -33,7 +33,7 @@ We will need to:
 Back end built on MongoDB to save user auth and user data.
 
   ##### Backend: MongoDB/Express
-  ##### Frontend: React/Node.js and D3 visualization library
+  ##### Frontend: React/Node.js 
 
 ## Group Members & Work Breakdown
 
@@ -45,17 +45,17 @@ Back end built on MongoDB to save user auth and user data.
 ### Day 1 (MVP: User Auth)
 
    Backend - **Aimy/Viv**
-   - setting up skeleton
-   - setting up auth database
+   - Set up MERN skeleton
+   - Set up user auth backend
 
    Frontend - **Karl/Eddy**
-   - setting up login/signup forms (css styling)
-   - conceptual design the main dash, emotion show page, and profile page (contains index of favorites)
-   - head start on readME
+   - Set up login/signup forms (css styling)
+   - Outline the design of main dash, emotion show page, and profile page (contains index of favorites)
+   - Head start on readME
 
 ### Day 2 (MVP: User Auth)
-  - Connect User Auth to frontend 
-  - meeting to decide additional duties
+  - Connect user auth backend to frontend 
+  - Meet to decide additional duties
 
 ### Day 3 (MVP: Categories/Emotions, Dashboard/Splash page)
   - Backend - **Aimy/Eddy**
